@@ -12,11 +12,14 @@ I build AI systems that keep working when nobody is watching. I spent three year
 </p>
 <p>
   <img src="img/work-production-v7.svg" alt="An agent system, live. Mirian AI, 2026, Founding AI Engineer. An agentic AI system for accounts receivable, live with its first client within eight weeks. I was the only engineer on it." width="49%">
-  <a href="https://github.com/kirubanath/Pommy-public"><img src="img/work-pommy-v6.svg" alt="Pommy. A focus timer for the Mac, narrated by a tomato with opinions. Open the repository." width="49%"></a>
+  <a href="https://github.com/kirubanath/portable-agent-setup"><img src="img/work-setup-v1.svg" alt="One setup, every coding agent. Claude, Codex, Cursor and Gemini all share one home folder: my rules, my habits and 111 lessons learned the hard way. Switch tools and nothing gets forgotten. Open the repository." width="49%"></a>
 </p>
 <p>
   <a href="https://github.com/kirubanath/job-search-agents"><img src="img/work-agents-v8.svg" alt="The memory that runs my job search. The agents start every chat knowing nothing, so the system is what they read: a map and one home for every fact. Four of them do the paperwork. They are not allowed to click Apply. A person does that part, and the person is me. Open the repository." width="49%"></a>
-  <a href="https://kirubanath.github.io"><img src="img/work-site-v6.svg" alt="This website. One HTML file and four fonts. No framework, no trackers, no cookies. Open the site." width="49%"></a>
+  <a href="https://github.com/kirubanath/Pommy-public"><img src="img/work-pommy-v7.svg" alt="Pommy. A focus timer for the Mac, narrated by a tomato with opinions. Open the repository." width="49%"></a>
+</p>
+<p>
+  <a href="https://kirubanath.github.io"><img src="img/work-site-v7.svg" alt="This website. One HTML file and four fonts. No framework, no trackers, no cookies. Open the site." width="49%"></a>
 </p>
 
 ## What the work taught me
