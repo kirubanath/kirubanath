@@ -15,7 +15,7 @@ I build AI systems that keep working when nobody is watching. I spent three year
   <a href="https://github.com/kirubanath/Pommy-public"><img src="img/work-pommy-v6.svg" alt="Pommy. A focus timer for the Mac, narrated by a tomato with opinions. Open the repository." width="49%"></a>
 </p>
 <p>
-  <a href="https://github.com/kirubanath/job-search-agents"><img src="img/work-agents-v6.svg" alt="Five agents run my job search. They read the job sites, draft the letters and keep score in a spreadsheet. They are not allowed to click Apply. Open the repository." width="49%"></a>
+  <a href="https://github.com/kirubanath/job-search-agents"><img src="img/work-agents-v7.svg" alt="Four agents run my job search. They read the job sites, draft the letters and keep score in a spreadsheet. They are not allowed to click Apply. Open the repository." width="49%"></a>
   <a href="https://kirubanath.github.io"><img src="img/work-site-v6.svg" alt="This website. One HTML file and four fonts. No framework, no trackers, no cookies. Open the site." width="49%"></a>
 </p>
 
